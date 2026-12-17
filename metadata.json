@@ -1,0 +1,6 @@
+{
+  "name": "Jelajah Bumi – Petualangan Mengenal Bumi",
+  "description": "Media pembelajaran digital interaktif IPAS kelas V SD berbentuk game petualangan edukatif mengenal permukaan Bumi, perubahan wajah Bumi, struktur dalam Bumi, siklus air, dan bentang alam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
